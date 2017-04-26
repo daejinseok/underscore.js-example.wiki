@@ -1,3 +1,15 @@
+## _.findLastIndex(array, predicate, [context]) 
+
+```javascript
+var users = [{'id': 1, 'name': 'Bob', 'last': 'Brown'},
+             {'id': 2, 'name': 'Ted', 'last': 'White'},
+             {'id': 3, 'name': 'Frank', 'last': 'James'},
+             {'id': 4, 'name': 'Ted', 'last': 'Jones'}];
+
+_.findLastIndex(users, { name: 'Ted' });
+=> 3
+```
+
 ## rest(array, [index]) 
 > Aliases: tail, drop 
 
