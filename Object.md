@@ -1,4 +1,4 @@
-isEqual(object, other) 
+## isEqual(object, other) 
 
 ```javascript
 var stooge = {name: 'moe', luckyNumbers: [13, 27, 34]};
