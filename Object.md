@@ -10,3 +10,10 @@ stooge == clone;
 _.isEqual(stooge, clone);
 => true
 ```
+
+## _.extend(destination, *sources)
+
+```javascript
+_.extend({name: 'moe'}, {age: 50});
+=> {name: 'moe', age: 50}
+```
